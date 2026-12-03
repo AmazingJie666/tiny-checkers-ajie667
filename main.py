@@ -1,6 +1,6 @@
 import json as j,os,sys,urllib.request as u
 U=os.environ["MAKEFUN_ENV_URL"]
-B=8000
+B=10000
 I=1000000
 Q=99999
 def S(i,d):
@@ -24,7 +24,7 @@ def T(p,b):
   with u.urlopen(r) as x:return j.load(x)
  except Exception as y:sys.exit(str(y))
 def E(a,b,c,d):
- m=100*(a.bit_count()-c.bit_count())+150*(b.bit_count()-d.bit_count())
+ m=100*(a.bit_count()-c.bit_count())+175*(b.bit_count()-d.bit_count())
  s=m
  for x,t,g in((a,PM,1),(b,PK,1),(c,QM,-1),(d,PK,-1)):
   while x:
@@ -79,7 +79,7 @@ def R(a,b,c,d,e,g,h,i,j,k):
  N[0]+=1
  if N[0]>B:raise A
  if k>=40:return 0
- y=a|b<<32|c<<64|d<<96|e<<128
+ y=a|b<<32|c<<64|d<<96|e<<128|k<<129
  t=None
  if k<=30:
   v=TT.get(y)
